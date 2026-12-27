@@ -1,0 +1,5 @@
+{
+  "api_base": "https://deepfin.vip/api/v1/external/market",
+  "auth_mode": "auto",
+  "data_mode": "live"
+}
